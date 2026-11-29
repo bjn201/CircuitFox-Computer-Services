@@ -1,3 +1,8 @@
+# Public content is available to search engines and AI search crawlers.
+User-agent: OAI-SearchBot
+Allow: /
+
 User-agent: *
 Allow: /
+
 Sitemap: https://www.circuitfoxtech.com/sitemap.xml
