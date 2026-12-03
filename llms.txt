@@ -19,6 +19,7 @@
 ## Shop and resources
 - [Technology shop](https://www.circuitfoxtech.com/shop/)
 - [Portable power](https://www.circuitfoxtech.com/portable-power/)
+- [AI automation business case guide](https://www.circuitfoxtech.com/guides/ai-automation-business-case/): Worked example of calculating potential time savings, costs, simple payback and safe pilot evaluation.
 - [Practical guides](https://www.circuitfoxtech.com/guides/)
 - [News and insights](https://www.circuitfoxtech.com/news/)
 - [Contact](https://www.circuitfoxtech.com/#contact): 07410 582082; info@circuitfoxtech.com
