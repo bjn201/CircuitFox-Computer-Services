@@ -38,3 +38,10 @@
 .pillar-card .editorial-image{aspect-ratio:16/9}
 .editorial figure img{width:100%;height:auto;max-height:none;aspect-ratio:16/9;object-fit:cover;border-radius:6px;background:#17212a}
 @media(prefers-reduced-motion:reduce){.editorial-image img{transition:none}}
+
+/* AI consultancy and expanded navigation */
+.ai-visual{background:#1a1a1a;color:#fff;border-radius:6px;padding:clamp(24px,4vw,46px)}.ai-visual .eyebrow{color:#ffab75}.ai-visual-step{display:flex;gap:16px;align-items:center;border-top:1px solid #555;padding:22px 0}.ai-visual-step span{color:#ffab75;font-weight:700}.ai-visual p:last-child{margin:16px 0 0;color:#dedede}.ai-service-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}.ai-service-card{border:1px solid var(--border);border-radius:6px;background:#fff;padding:24px}.ai-service-card p:last-child{margin:0}.ai-pillar-visual{aspect-ratio:16/9;background:#1a1a1a;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-decoration:none;border-radius:0;padding:12px;text-align:center}.ai-pillar-visual span:first-child{font-size:clamp(32px,4vw,54px);font-weight:700;color:#ffab75;line-height:1}.ai-pillar-visual span:last-child{font-size:14px}.pillar-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.header-row nav>a[aria-current=page]{color:var(--orange);text-decoration:underline}
+@media(min-width:1101px) and (max-width:1279px){.header-row{flex-wrap:wrap}.menu-toggle{display:block;margin-left:auto}#main-menu{display:none;width:100%}#main-menu.menu-open{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 20px}#main-menu .quote-button,#main-menu .header-actions{grid-column:1/-1}.header-row nav>a:not(.button){font-size:16px;white-space:normal}#main-menu .header-actions .quote-button{width:auto;margin:0}}
+@media(min-width:1280px){.header-row nav{gap:10px}.header-row{gap:16px}.header-row .brand{font-size:22px}.header-actions .button{padding-inline:12px}}
+@media(max-width:1000px){.pillar-grid,.ai-service-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.pillar-grid,.ai-service-grid{grid-template-columns:1fr}}

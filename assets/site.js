@@ -72,3 +72,11 @@ if(form&&["Standard Build","Gaming Lite","Gaming Plus","Extreme Build"].includes
 
 // Recover gracefully from third-party editorial photo errors using genuine local product photography.
 document.addEventListener('error', event => {const image=event.target;if(!(image instanceof HTMLImageElement))return;const fallback=image.dataset.fallbackSrc;if(!fallback)return;image.removeAttribute('data-fallback-src');image.src=fallback;}, true);
+
+// Ensure older static pages expose the new consultancy service.
+if(menu && !menu.querySelector('a[href="/ai-consultancy/"]')){
+  const aiLink=document.createElement('a');
+  aiLink.href='/ai-consultancy/';aiLink.textContent='AI Consultancy';
+  const firstLink=menu.querySelector('a');
+  if(firstLink) firstLink.after(aiLink); else menu.prepend(aiLink);
+}

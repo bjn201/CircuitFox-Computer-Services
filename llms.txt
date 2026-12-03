@@ -3,6 +3,7 @@
 > Independent technology business based in Ashtead, Surrey, UK. Also listed as CircuitFox PC Repair and IT Services. Local computer services and an online technology shop.
 
 ## Local services
+- [AI consultancy](https://www.circuitfoxtech.com/ai-consultancy/): AI adoption, workflow automation, private local AI, AI-ready workstations and practical training for small businesses and professionals in Surrey.
 - [PC repair](https://www.circuitfoxtech.com/pc-repair/): Desktop computer repair, hardware troubleshooting, upgrades and performance support in Ashtead and nearby Surrey areas.
 - [Laptop support](https://www.circuitfoxtech.com/laptop-repair/): Laptop setup, Windows problems, slow performance, storage and troubleshooting in Ashtead, Leatherhead and surrounding Surrey.
 - [Windows installation](https://www.circuitfoxtech.com/windows-installation/): Local help installing and setting up Microsoft Windows, updates, drivers and everyday software in Ashtead and Surrey.
