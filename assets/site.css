@@ -45,3 +45,16 @@
 @media(min-width:1280px){.header-row nav{gap:10px}.header-row{gap:16px}.header-row .brand{font-size:22px}.header-actions .button{padding-inline:12px}}
 @media(max-width:1000px){.pillar-grid,.ai-service-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:700px){.pillar-grid,.ai-service-grid{grid-template-columns:1fr}}
+
+/* Full-width fixed-fee consultation banner; mobile-first readable pricing and touch target. */
+.ai-consultation-banner{display:block;width:100%;background:var(--orange);color:#1a1a1a;text-decoration:none;border-radius:0;border-block:1px solid #a8430b}
+.ai-consultation-row{display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:clamp(20px,4vw,56px);padding-block:24px}
+.ai-consultation-copy,.ai-consultation-price{display:flex;flex-direction:column;gap:4px;min-width:0}
+.ai-consultation-copy strong{font-size:clamp(20px,2.7vw,30px);line-height:1.2}
+.ai-consultation-copy span,.ai-consultation-price span{font-size:15px;line-height:1.4}
+.ai-consultation-price strong{font-size:clamp(36px,4.5vw,54px);line-height:1;font-variant-numeric:tabular-nums}
+.ai-consultation-action{display:flex;align-items:center;justify-content:center;gap:10px;background:#1a1a1a;color:#fff;font-weight:650;border-radius:4px;min-height:48px;padding:12px 18px;text-align:center}
+.ai-consultation-banner:hover .ai-consultation-action{background:#fff;color:#1a1a1a}
+.ai-consultation-banner:focus-visible{outline-offset:-5px}
+@media(max-width:700px){.ai-consultation-row{grid-template-columns:minmax(0,1fr) auto;gap:16px;padding-block:22px}.ai-consultation-action{grid-column:1/-1;width:100%;min-height:52px}.ai-consultation-copy strong{font-size:22px}.ai-consultation-price strong{font-size:40px}.ai-consultation-price span{font-size:14px}.ai-consultation-price{text-align:right}.ai-hero .ai-visual{display:none}}
+@media(max-width:340px){.ai-consultation-row{gap:12px}.ai-consultation-copy strong{font-size:19px}.ai-consultation-price strong{font-size:34px}}
