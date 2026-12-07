@@ -58,3 +58,10 @@
 .ai-consultation-banner:focus-visible{outline-offset:-5px}
 @media(max-width:700px){.ai-consultation-row{grid-template-columns:minmax(0,1fr) auto;gap:16px;padding-block:22px}.ai-consultation-action{grid-column:1/-1;width:100%;min-height:52px}.ai-consultation-copy strong{font-size:22px}.ai-consultation-price strong{font-size:40px}.ai-consultation-price span{font-size:14px}.ai-consultation-price{text-align:right}.ai-hero .ai-visual{display:none}}
 @media(max-width:340px){.ai-consultation-row{gap:12px}.ai-consultation-copy strong{font-size:19px}.ai-consultation-price strong{font-size:34px}}
+
+/* Header shop CTA: maintain the content alignment and fit both actions on one line. */
+#main-menu .quote-button,#main-menu .shop-button{white-space:nowrap;min-width:0;margin:0}
+#main-menu .shop-button[aria-current=page]{color:#fff;text-decoration:none}
+@media(min-width:1280px){.header-row #main-menu{flex:1;justify-content:flex-end;gap:12px;min-width:0}.header-row #main-menu>a{flex-shrink:0}.header-row #main-menu .quote-button,.header-row #main-menu .shop-button{min-width:115px;padding-inline:16px}}
+@media(max-width:1279px){#main-menu .quote-button,#main-menu .shop-button{grid-column:auto;width:100%;padding-inline:10px;justify-self:stretch}}
+@media(max-width:350px){#main-menu .quote-button,#main-menu .shop-button{grid-column:1/-1}}

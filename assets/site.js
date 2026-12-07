@@ -80,3 +80,14 @@ if(menu && !menu.querySelector('a[href="/ai-consultancy/"]')){
   const firstLink=menu.querySelector('a');
   if(firstLink) firstLink.after(aiLink); else menu.prepend(aiLink);
 }
+
+// Promote the existing shop link on older static pages without duplicating it.
+if(menu && !menu.querySelector('.shop-button')){
+  const shopLink=menu.querySelector('a[href="/shop/"]');
+  const quoteLink=menu.querySelector('.quote-button');
+  if(shopLink && quoteLink){
+    shopLink.classList.add('button','shop-button');
+    shopLink.textContent='Shop';
+    quoteLink.after(shopLink);
+  }
+}
